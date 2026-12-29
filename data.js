@@ -22,13 +22,14 @@ const certifications = [
 
 const achievements = [
   {
-        title: "ISRO",
-        detail: "Participated in [event/program name]"
-        image:"images/Incent.jpeg"
-    },
-    {
-        title: "Deputy to Lead in two months",
-        detail: "Event team, INCENT Incubation Centre",
-        image:"images/Incent.jpeg"
-    }
+    title: "ISRO",
+    detail: "Participated in [event/program name]",
+    image: "images/isro.jpg"
+  },
+  {
+    title: "Deputy to Lead in two months",
+    detail: "Event team, INCENT Incubation Centre",
+    image: "images/Incent.jpeg"
+  }
+];
 ];
