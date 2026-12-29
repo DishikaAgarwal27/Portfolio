@@ -9,7 +9,7 @@ const projects = [
 ];
 
 const experience = [
-  {tag: "Internship · 2026", title: "Linux System Administration", did: "I managed users, permissions, services, networking and storage on RHEL at R-CAT.", result: "Earned RHCSA with a score of 285/300."},
+  {tag: "Internship · 2026", title: "Linux System Administration", did: "I managed users, permissions, services, networking and storage on RHEL at R-CAT.", result: "Gained hands-on practical experience in Linux system administration and command-line operations.."},
   {tag: "Leadership · 2025–26", title: "INCENT Event Team", did: "I directed planning and execution of university technology and innovation events.", result: "Rose from Deputy to Lead in two months, coordinating 10+ members."},
 ];
 
