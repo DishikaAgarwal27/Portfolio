@@ -5,7 +5,7 @@
 const projects = [
   {tag: "Database · 2026", title: "Sales & Inventory Database", logo: "SI", stack: "MySQL | SQL", did: "I designed a MySQL database for customers, products, suppliers, orders, inventory and payments.", result: "SQL queries that generate sales and inventory insights.", image: "images/project-database.svg", link: ""},
   {tag: "Web app · 2025", title: "Personal Achievement Dashboard", logo: "PA", stack: "Python | Flask | SQLite | HTML | CSS", did: "I built a Flask and SQLite app to track academic, technical and extracurricular achievements.", result: "Structured records shown in a clean, easy-to-navigate interface.", image: "images/project-dashboard.svg", link: ""},
-  {tag: "Website · 2025", title: "Urban Fork Restaurant", logo: "UF", stack: "HTML | CSS", did: "I designed a restaurant website with semantic HTML5 and CSS3.", result: "A responsive site with menu sections and image galleries.", image: "images/project-urbanfork.svg", link: ""},
+  {tag: "Website · 2025", title: "Urban Fork Restaurant", logo: "UF", stack: "HTML | CSS", did: "I designed a restaurant website with semantic HTML5 and CSS3.", result: "A responsive site with menu sections and image galleries.", image: "images/UrbanFork.jpeg", link: ""},
 ];
 
 const experience = [
@@ -24,7 +24,7 @@ const achievements = [
   {
     title: "ISRO-IIRS Certificate of Merit",
     detail:"Completed IIRS-ISRO's online course on Space Technology for Disaster Risk Reduction",
-    image: "images/isro.jpg"
+    image: "images/ISRO.jpeg"
   },
   {
     title: "Deputy to Lead in two months",
