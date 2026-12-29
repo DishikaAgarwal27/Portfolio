@@ -22,8 +22,8 @@ const certifications = [
 
 const achievements = [
   {
-    title: "ISRO",
-    detail: "Participated in [event/program name]",
+    title: "ISRO-IIRS Certificate of Merit",
+    detail:"Completed IIRS-ISRO's online course on Space Technology for Disaster Risk Reduction",
     image: "images/isro.jpg"
   },
   {
