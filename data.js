@@ -21,6 +21,14 @@ const certifications = [
 ];
 
 const achievements = [
-  {title: "285/300 in RHCSA", detail: "Red Hat certification exam"},
-  {title: "Deputy to Lead in two months", detail: "Event team, INCENT Incubation Centre"},
+  {
+        title: "ISRO",
+        detail: "Participated in [event/program name]"
+        image:"images/Incent.jpeg"
+    },
+    {
+        title: "Deputy to Lead in two months",
+        detail: "Event team, INCENT Incubation Centre",
+        image:"images/Incent.jpeg"
+    }
 ];
