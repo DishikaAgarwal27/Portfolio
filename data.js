@@ -32,4 +32,3 @@ const achievements = [
     image: "images/Incent.jpeg"
   }
 ];
-];
