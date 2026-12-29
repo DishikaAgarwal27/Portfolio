@@ -15,7 +15,7 @@ const experience = [
 
 const certifications = [
   {title: "Red Hat Certified System Administrator", detail: "RHCSA EX200 · Score 285/300", image: "RHCSA Certificate.jpeg", link: ""},
-  {title: "CS50's Introduction to Computer Science", detail: "Harvard University · 2026", image: "Harvard Certificate.jpeg", link: ""},
+  {title: "CS50's Introduction to Computer Science", detail: "Harvard University · 2026", image: "image/Harvard Certificate.jpeg", link: ""},
   {title: "OCI AI Foundations Associate", detail: "Oracle · Oct 2025", image: "Oracle.jpeg", link: ""},
   {title: "Google Cloud Career Launchpad", detail: "Data Analytics Track · Feb 2026", image: "images/cert-google.svg", link: ""},
 ];
