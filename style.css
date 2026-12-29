@@ -1,68 +1,447 @@
-:root{--wine:#5a0f18;--ink:#171112;--cream:#f4efec;--white:#fff}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font:400 15px/1.7 Montserrat,Arial,sans-serif;background:var(--white);color:var(--ink)}
-a{color:inherit}
-.wrap{max-width:1040px;margin:auto;padding:0 20px}
-nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding-top:18px;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
-nav a{text-decoration:none}
-nav div{display:flex;gap:18px;flex-wrap:wrap}
-h1,h2,h3{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;line-height:.95;letter-spacing:.01em}
-h2{font-size:clamp(52px,10vw,92px);color:var(--wine);margin-bottom:28px}
-.hero{text-align:center;padding:44px 0 56px}
-.hero h1{font-size:clamp(66px,15vw,170px);color:var(--wine)}
-.photo{display:block;width:min(330px,76vw);aspect-ratio:1;border-radius:50%;margin:8px auto 0;object-fit:cover}
-.script{font:400 clamp(52px,10vw,86px)/1 Allura,cursive;color:var(--wine);position:relative;margin-top:-40px;text-shadow:0 0 8px #fff,0 0 8px #fff,0 0 8px #fff}
-.role{font-weight:500;margin:14px auto 22px;max-width:30em}
-.btn{display:inline-block;background:var(--wine);color:#fff;text-decoration:none;font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:13px;padding:15px 30px;border-radius:40px}
-.btn:hover{background:var(--ink)}
-section{padding:64px 0}
-.about{background:var(--wine);color:#fff}
-.about h2{color:#fff}
-.about p{font-size:18px;max-width:40em}
-.stats{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.stats span{background:#fff;color:var(--ink);border-radius:14px;padding:10px 20px;font-size:12px}
-.stats b{display:block;font:400 30px/1.1 'Bebas Neue',Impact,sans-serif;color:var(--wine)}
-.work{background:var(--cream)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
-.card{background:#fff;border:1.5px solid var(--wine);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:12px}
-.num{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--wine)}
-.card h3{font-size:32px}
-.res{margin-top:auto;background:var(--wine);color:#fff;border-radius:12px;padding:14px 16px;font-size:13px}
-.res b{display:block;text-transform:uppercase;letter-spacing:.12em;font-size:10px}
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px}
-.group h3{font-size:26px;margin-bottom:10px}
-ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
-li{border:1px solid var(--wine);border-radius:30px;padding:4px 14px;font-size:13px}
-footer{background:var(--wine);color:#fff;text-align:center;padding:70px 0 40px}
-footer h2{color:#fff;margin-bottom:6px}
-footer .btn{background:#fff;color:var(--wine);font-size:18px;padding:20px 48px;margin:26px 0}
-.links{display:flex;justify-content:center;gap:28px;flex-wrap:wrap;font-weight:700}
-.missing{border:1px dashed #fff;padding:0 10px}
-.actions{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}
-.btn.alt{background:#fff;color:var(--wine);border:2px solid var(--wine);padding:13px 28px}
-footer .btn{margin:26px 6px 14px;vertical-align:middle}
-footer .links{margin-top:12px}
-.view{margin-top:auto;align-self:flex-start;font-weight:700;color:var(--wine)}
-.res+.view{margin-top:0}
+/* =========================================================
+   PORTFOLIO STYLES
+   1. Colours             6. About section
+   2. Basics              7. Cards (shared)
+   3. Navigation          8. Project cards
+   4. Buttons             9. Skills
+   5. Top section (hero) 10. Contact (footer)
+                         11. Picture pop-up
+   ========================================================= */
 
-/* Picture cards */
-.thumb{display:block;width:100%;padding:0;border:1px solid var(--wine);border-radius:10px;overflow:hidden;background:#fff;cursor:pointer}
-.thumb img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top}
-.view{background:none;border:0;font:700 14px Montserrat,Arial,sans-serif;cursor:pointer;text-decoration:none}
-dialog{margin:auto;width:min(900px,94vw);max-height:90vh;border:0;border-radius:14px;padding:14px}
-dialog::backdrop{background:rgba(0,0,0,.75)}
-dialog img{display:block;width:100%;margin-top:10px}
 
-/* "Hi, I'm" line */
-.hi{display:block;font:400 .42em/1.3 Allura,cursive}
-/* Project cards */
-#projectList{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
-#projectList .card{padding:18px}
-.head{display:flex;align-items:center;gap:12px}
-.logo{flex:none;width:44px;height:44px;border-radius:50%;background:var(--wine);color:#fff;display:grid;place-items:center;font-weight:700;font-size:13px}
-.name{flex:1;min-width:0}
-.name h3{font-size:26px}
-.stack{font-size:11px;color:#6b6062}
-.visit{flex:none;background:var(--wine);color:#fff;border:0;border-radius:30px;padding:9px 18px;font:700 13px Montserrat,Arial,sans-serif;cursor:pointer}
-#projectList .thumb{margin-top:auto}
+/* ---------- 1. Colours (change these to recolour the site) ---------- */
+
+:root {
+  --wine: #5a0f18;      /* main maroon */
+  --ink: #171112;       /* dark text */
+  --cream: #f4efec;     /* light background */
+  --white: #fff;
+}
+
+
+/* ---------- 2. Basics ---------- */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font: 400 15px/1.7 Montserrat, Arial, sans-serif;
+  background: var(--white);
+  color: var(--ink);
+}
+
+a {
+  color: inherit;
+}
+
+h1,
+h2,
+h3 {
+  font-family: 'Bebas Neue', Impact, sans-serif;
+  font-weight: 400;
+  line-height: 0.95;
+  letter-spacing: 0.01em;
+}
+
+/* Section titles. clamp(smallest, flexible, largest) */
+h2 {
+  font-size: clamp(52px, 10vw, 92px);
+  color: var(--wine);
+  margin-bottom: 28px;
+}
+
+section {
+  padding: 64px 0;
+}
+
+/* Keeps content centred */
+.wrap {
+  max-width: 1040px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+
+/* ---------- 3. Navigation ---------- */
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 18px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+nav a {
+  text-decoration: none;
+}
+
+nav div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+
+/* ---------- 4. Buttons ---------- */
+
+.btn {
+  display: inline-block;
+  padding: 15px 30px;
+  border-radius: 40px;
+  background: var(--wine);
+  color: var(--white);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background: var(--ink);
+}
+
+/* White button with maroon border (Download resume) */
+.btn.alt {
+  padding: 13px 28px;
+  border: 2px solid var(--wine);
+  background: var(--white);
+  color: var(--wine);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+
+/* ---------- 5. Top section (hero) ---------- */
+
+.hero {
+  text-align: center;
+  padding: 44px 0 56px;
+}
+
+.hero h1 {
+  font-size: clamp(66px, 15vw, 170px);
+  color: var(--wine);
+}
+
+/* "Hi, I'm" */
+.hi {
+  display: block;
+  font: 400 0.42em/1.3 Allura, cursive;
+}
+
+.photo {
+  display: block;
+  width: min(330px, 76vw);
+  aspect-ratio: 1;
+  margin: 8px auto 0;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* "Portfolio" in handwriting */
+.script {
+  position: relative;
+  margin-top: -40px;
+  font: 400 clamp(52px, 10vw, 86px)/1 Allura, cursive;
+  color: var(--wine);
+  text-shadow: 0 0 8px #fff, 0 0 8px #fff, 0 0 8px #fff;
+}
+
+.role {
+  max-width: 30em;
+  margin: 14px auto 22px;
+  font-weight: 500;
+}
+
+
+/* ---------- 6. About section ---------- */
+
+.about {
+  background: var(--wine);
+  color: var(--white);
+}
+
+.about h2 {
+  color: var(--white);
+}
+
+.about p {
+  max-width: 40em;
+  font-size: 18px;
+}
+
+/* The three number boxes */
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.stats span {
+  padding: 10px 20px;
+  border-radius: 14px;
+  background: var(--white);
+  color: var(--ink);
+  font-size: 12px;
+}
+
+.stats b {
+  display: block;
+  font: 400 30px/1.1 'Bebas Neue', Impact, sans-serif;
+  color: var(--wine);
+}
+
+
+/* ---------- 7. Cards (projects, experience, certificates, awards) ---------- */
+
+/* Cream background for some sections */
+.work {
+  background: var(--cream);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 18px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 24px;
+  border: 1.5px solid var(--wine);
+  border-radius: 18px;
+  background: var(--white);
+}
+
+.card h3 {
+  font-size: 32px;
+}
+
+/* Small label above a card title */
+.num {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--wine);
+}
+
+/* Maroon "Result" box */
+.res {
+  margin-top: auto;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: var(--wine);
+  color: var(--white);
+  font-size: 13px;
+}
+
+.res b {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+/* Clickable picture */
+.thumb {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 1px solid var(--wine);
+  border-radius: 10px;
+  background: var(--white);
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.thumb img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: top;
+}
+
+/* Text link such as "See preview" */
+.view {
+  align-self: flex-start;
+  margin-top: auto;
+  border: 0;
+  background: none;
+  color: var(--wine);
+  font: 700 14px Montserrat, Arial, sans-serif;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.res + .view {
+  margin-top: 0;
+}
+
+
+/* ---------- 8. Project cards ---------- */
+
+#projectList {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+}
+
+#projectList .card {
+  padding: 18px;
+}
+
+#projectList .thumb {
+  margin-top: auto;
+}
+
+/* Top row: logo, name, Visit button */
+.head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--wine);
+  color: var(--white);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.name {
+  flex: 1;
+  min-width: 0;
+}
+
+.name h3 {
+  font-size: 26px;
+}
+
+.stack {
+  font-size: 11px;
+  color: #6b6062;
+}
+
+.visit {
+  flex: none;
+  padding: 9px 18px;
+  border: 0;
+  border-radius: 30px;
+  background: var(--wine);
+  color: var(--white);
+  font: 700 13px Montserrat, Arial, sans-serif;
+  cursor: pointer;
+}
+
+
+/* ---------- 9. Skills ---------- */
+
+.skills {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 28px;
+}
+
+.group h3 {
+  margin-bottom: 10px;
+  font-size: 26px;
+}
+
+ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+}
+
+li {
+  padding: 4px 14px;
+  border: 1px solid var(--wine);
+  border-radius: 30px;
+  font-size: 13px;
+}
+
+
+/* ---------- 10. Contact (footer) ---------- */
+
+footer {
+  padding: 70px 0 40px;
+  background: var(--wine);
+  color: var(--white);
+  text-align: center;
+}
+
+footer h2 {
+  margin-bottom: 6px;
+  color: var(--white);
+}
+
+footer .btn {
+  margin: 26px 6px 14px;
+  padding: 20px 48px;
+  background: var(--white);
+  color: var(--wine);
+  font-size: 18px;
+  vertical-align: middle;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 28px;
+  font-weight: 700;
+}
+
+footer .links {
+  margin-top: 12px;
+}
+
+
+/* ---------- 11. Picture pop-up ---------- */
+
+dialog {
+  width: min(900px, 94vw);
+  max-height: 90vh;
+  margin: auto;
+  padding: 14px;
+  border: 0;
+  border-radius: 14px;
+}
+
+dialog::backdrop {
+  background: rgba(0, 0, 0, 0.75);
+}
+
+dialog img {
+  display: block;
+  width: 100%;
+  margin-top: 10px;
+}
